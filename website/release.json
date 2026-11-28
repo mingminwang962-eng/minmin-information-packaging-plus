@@ -1,0 +1,20 @@
+{
+  "version": "1.0.0",
+  "notice": "首次公开发行；先理解整篇与各段，再给词句和新理解；选择后直接合稿并显示逐处改动。",
+  "download_url": "https://tools.minmin11538.cn/encapsulation/downloads/minmin-information-packaging-plus-v1.0.0.zip",
+  "bytes": 3771093,
+  "sha256": "c1ff34294d21e998b606b03f42d83f9f0f42b8b8b99ac1654c58b34bb530f17a",
+  "archive_root": "minmin-information-packaging-plus",
+  "skill_entry": "min-信息封装plus/SKILL.md",
+  "skills": [
+    {
+      "name": "min-信息封装plus",
+      "path": "min-信息封装plus",
+      "version": "1.0.0"
+    }
+  ],
+  "release_status": "published",
+  "released_at": "2026-11-28",
+  "release_number": 1,
+  "instructions_url": "https://tools.minmin11538.cn/encapsulation/install.md"
+}
