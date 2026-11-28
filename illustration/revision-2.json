@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-28",
+  "public_name": "min-信息封装",
+  "revision": "user-approved naming and illustration correction",
+  "unchanged": [
+    "creative workflow",
+    "private manuscripts",
+    "original licenses",
+    "previous immutable release artifacts"
+  ],
+  "old_generation_records": "Original prompt.txt and original.png retained as actual prior-generation history; they are not the currently displayed illustration.",
+  "method": "OpenAI built-in image_gen",
+  "style_reference": "https://me.minmin11538.cn/resource-previews/skill-cards-20261125/opening-skill.webp",
+  "reference_role": "author-approved prior official icon, style only",
+  "original": "illustration/original-paper-v2.png",
+  "web": "website/images/illustration-paper-v2.webp",
+  "scope": "public product installation and personal homepage",
+  "review": "Visually checked 词/句/新理解, three selected slips, transparent background, no personal data or third-party stock."
+}

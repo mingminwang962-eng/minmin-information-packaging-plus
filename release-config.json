@@ -1,10 +1,10 @@
 {
   "id": "information-packaging-plus",
-  "name": "信息封装 Plus",
-  "skill": "min-信息封装plus",
+  "name": "min-信息封装",
+  "skill": "min-信息封装",
   "slug": "encapsulation",
-  "archive": "minmin-information-packaging-plus",
-  "version": "1.0.0",
-  "release_number": 1,
-  "notice": "首次公开发行；先理解整篇与各段，再给词句和新理解；选择后直接合稿并显示逐处改动。"
+  "archive": "minmin-information-packaging",
+  "version": "1.0.1",
+  "release_number": 2,
+  "notice": "统一 min-技能名称与安装后自然语言引导；配图沿用同系列手绘风格。"
 }
